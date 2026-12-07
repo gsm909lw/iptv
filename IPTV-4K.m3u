@@ -111,7 +111,6 @@ http://192.168.10.100:5555/rtp/239.3.1.26:8108
 http://192.168.10.100:5555/rtp/239.3.1.143:4120
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://gitee.com/gsm909/iptv/raw/main/img/四川卫视.png" group-title="卫视",四川卫视[超清HDR]
 http://192.168.10.100:5555/rtp/239.3.1.131:3001
-http://192.168.10.100:5555/rtp/239.3.1.29:8288
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gitee.com/gsm909/iptv/raw/main/img/山西卫视.png" group-title="卫视",山西卫视
 http://192.168.10.100:5555/rtp/239.3.1.42:8172
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gitee.com/gsm909/iptv/raw/main/img/广西卫视.png" group-title="卫视",广西卫视
